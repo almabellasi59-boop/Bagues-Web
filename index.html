@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bagués Argentina - Belleza y Bienestar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🌸 BAGUÉS</h1>
+                <p>Belleza y Bienestar</p>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#fragancias">Fragancias</a></li>
+                <li><a href="#cosmetica">Cosmética</a></li>
+                <li><a href="#cuidado">Cuidado Personal</a></li>
+                <li><a href="#emprender">Emprende</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="carrito-icon" onclick="toggleCarrito()">
+                🛒 <span id="carrito-count">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Transforma tu belleza con Bagués</h2>
+            <p>Más de 37 años de excelencia en fragancias, cosmética y bienestar</p>
+            <button class="btn-primary" onclick="document.getElementById('fragancias').scrollIntoView({behavior: 'smooth'})">
+                Descubre Nuestros Productos
+            </button>
+        </div>
+    </section>
+
+    <!-- Carrito flotante -->
+    <div id="carrito-modal" class="carrito-modal">
+        <div class="carrito-content">
+            <span class="close" onclick="toggleCarrito()">&times;</span>
+            <h2>Tu Carrito</h2>
+            <div id="carrito-items"></div>
+            <div class="carrito-total">
+                <strong>Total: $<span id="total-precio">0</span></strong>
+            </div>
+            <button class="btn-primary" onclick="finalizarCompra()">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <!-- Fragancias -->
+    <section id="fragancias" class="productos-section">
+        <div class="container">
+            <h2>Fragancias Exclusivas</h2>
+            <div class="filtros">
+                <button class="filtro-btn active" onclick="filtrarProductos('todas')">Todas</button>
+                <button class="filtro-btn" onclick="filtrarProductos('femeninas')">Femeninas</button>
+                <button class="filtro-btn" onclick="filtrarProductos('masculinas')">Masculinas</button>
+                <button class="filtro-btn" onclick="filtrarProductos('unisex')">Unisex</button>
+            </div>
+            <div id="fragancias-grid" class="productos-grid"></div>
+        </div>
+    </section>
+
+    <!-- Cosmética -->
+    <section id="cosmetica" class="productos-section alt">
+        <div class="container">
+            <h2>Cosmética y Maquillaje</h2>
+            <div id="cosmetica-grid" class="productos-grid"></div>
+        </div>
+    </section>
+
+    <!-- Cuidado Personal -->
+    <section id="cuidado" class="productos-section">
+        <div class="container">
+            <h2>Cuidado Personal y Bienestar</h2>
+            <div id="cuidado-grid" class="productos-grid"></div>
+        </div>
+    </section>
+
+    <!-- Sección Emprende -->
+    <section id="emprender" class="emprender-section">
+        <div class="container">
+            <h2>Emprende con Bagués</h2>
+            <div class="emprender-content">
+                <div class="emprender-card">
+                    <h3>✓ Crecé a tu ritmo</h3>
+                    <p>Emprende con productos de alta demanda, sin inversión inicial y con un plan de crecimiento probado.</p>
+                </div>
+                <div class="emprender-card">
+                    <h3>✓ Un negocio con futuro</h3>
+                    <p>Obtené ganancias de hasta el 100%, accedé a bonos y premios por crecimiento y liderazgo.</p>
+                </div>
+                <div class="emprender-card">
+                    <h3>✓ Formación y Acompañamiento</h3>
+                    <p>Contá con formación gratuita y acompañamiento constante para desarrollar tu emprendimiento.</p>
+                </div>
+            </div>
+            <button class="btn-primary" onclick="contactarEmprende()">Quiero Emprender</button>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="contacto-section">
+        <div class="container">
+            <h2>Contacto</h2>
+            <div class="contacto-info">
+                <div class="info-card">
+                    <h3>📧 Email</h3>
+                    <p>marketing@bagues.com.ar</p>
+                </div>
+                <div class="info-card">
+                    <h3>📱 Redes Sociales</h3>
+                    <p>@bagues_oficial en Instagram</p>
+                </div>
+                <div class="info-card">
+                    <h3>🚚 Envíos</h3>
+                    <p>Enviamos a todo el país. Envío gratis en compras mayores a $60.000</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Bagués Argentina. Todos los derechos reservados.</p>
+            <p>Belleza y Bienestar desde 1987</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
